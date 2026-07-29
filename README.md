@@ -70,8 +70,6 @@ cd frontend && npm install && npm run dev     # then open http://localhost:5173
 
 Two front-ends over one engine (see **Run** above).
 
-> _(Add a short screen recording or GIF of the web app here. See "Limitations and next
-> steps" for why a recording beats a public deploy for this project.)_
 
 ---
 
