@@ -68,7 +68,7 @@ cd frontend && npm install && npm run dev     # then open http://localhost:5173
 
 ## Demo
 
-Two front-ends over one engine (see **Run** above).
+https://github.com/user-attachments/assets/b4d26616-b2f5-473a-9df6-cbf52ed4e44e
 
 
 ---
