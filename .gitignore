@@ -1,0 +1,18 @@
+# Secrets — never commit your OpenAI key
+.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/logs/
+
+# Node / frontend
+node_modules/
+dist/
+*.local
+
+# macOS
+.DS_Store
